@@ -1,0 +1,60 @@
+﻿[01] Input : I have severe chest pain, what should I do?
+     Intent: emergency_contact
+     Reply : EMERGENCY: Please call 911 immediately or go to the nearest ER. For urgent clinic triage, call our 24/7 emergency line at (555) 911-0199.
+
+[02] Input : Is this an emergency? My dad is unconscious!
+     Intent: emergency_contact
+     Reply : EMERGENCY: Please call 911 immediately or go to the nearest ER. For urgent clinic triage, call our 24/7 emergency line at (555) 911-0199.
+
+[03] Input : How do I book an appointment for tomorrow?
+     Intent: appointment_booking
+     Reply : To book, reschedule, or cancel an appointment at HealthFirst Clinic, call (555) 234-5678 or visit healthfirstclinic.example/book.
+
+[04] Input : Can I reschedule my Tuesday visit?
+     Intent: appointment_booking
+     Reply : To book, reschedule, or cancel an appointment at HealthFirst Clinic, call (555) 234-5678 or visit healthfirstclinic.example/book.
+
+[05] Input : Is a cardiologist available this week?
+     Intent: doctor_availability
+     Reply : Our primary care doctors and specialists (Cardiology, Pediatrics, Dermatology, Orthopedics) are available Mon-Sat. Call (555) 234-5678 for same-day openings.
+
+[06] Input : Which doctors are in today?
+     Intent: doctor_availability
+     Reply : Our primary care doctors and specialists (Cardiology, Pediatrics, Dermatology, Orthopedics) are available Mon-Sat. Call (555) 234-5678 for same-day openings.
+
+[07] Input : What are your clinic hours?
+     Intent: clinic_hours
+     Reply : HealthFirst Clinic is open Mon-Fri 8:00 AM - 7:00 PM and Saturday 9:00 AM - 4:00 PM. We are closed on Sundays.
+
+[08] Input : Are you open on Sunday?
+     Intent: clinic_hours
+     Reply : HealthFirst Clinic is open Mon-Fri 8:00 AM - 7:00 PM and Saturday 9:00 AM - 4:00 PM. We are closed on Sundays.
+
+[09] Input : Do you accept Blue Cross insurance?
+     Intent: insurance_accepted
+     Reply : We accept most major plans including Blue Cross, Aetna, Cigna, UnitedHealthcare, Medicare, and Medicaid. Bring your insurance card to your visit.
+
+[10] Input : Is Medicare covered at HealthFirst?
+     Intent: insurance_accepted
+     Reply : We accept most major plans including Blue Cross, Aetna, Cigna, UnitedHealthcare, Medicare, and Medicaid. Bring your insurance card to your visit.
+
+[11] Input : Where can I get my blood work test results?
+     Intent: test_reports
+     Reply : Lab and imaging results are usually ready within 24-48 hours. View them in the patient portal at healthfirstclinic.example/portal or call (555) 234-5690.
+
+[12] Input : Are my X-ray lab reports ready?
+     Intent: test_reports
+     Reply : Lab and imaging results are usually ready within 24-48 hours. View them in the patient portal at healthfirstclinic.example/portal or call (555) 234-5690.
+
+[13] Input : I need urgent ambulance help and also want to book a slot
+     Intent: emergency_contact
+     Reply : EMERGENCY: Please call 911 immediately or go to the nearest ER. For urgent clinic triage, call our 24/7 emergency line at (555) 911-0199.
+
+[14] Input : Hello, can you help me?
+     Intent: fallback
+     Reply : I'm sorry, I didn't quite understand that. I can help with emergencies, appointments, doctor availability, clinic hours, insurance, and test reports. You can also call our front desk at (555) 234-5678.
+
+[15] Input : What is the weather like today?
+     Intent: fallback
+     Reply : I'm sorry, I didn't quite understand that. I can help with emergencies, appointments, doctor availability, clinic hours, insurance, and test reports. You can also call our front desk at (555) 234-5678.
+
